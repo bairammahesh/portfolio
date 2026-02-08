@@ -1,0 +1,379 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #d1ddf9;
+    color: #333;
+    line-height: 1.6;
+    max-width: 1280px;
+    margin: auto;
+}
+
+
+header {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    z-index: 999;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px 40px;
+}
+
+
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 70px;
+    height:60px;
+}
+
+
+.logo h1 {
+    font-size: 30px;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav a {
+    font-size: 16px;
+    color: #444;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #007bff;
+}
+
+#banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+    gap: 40px;
+    flex-wrap: wrap;
+    min-height: 85vh;
+}
+
+#banner .left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.badge {
+    background: #007bff;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    width: max-content;
+    text-align: center;
+}
+section{
+    padding:50px 0px;
+}
+
+#banner h2 {
+    font-size: 36px;
+}
+
+#banner h2 span {
+    color: #007bff;
+}
+
+#banner p {
+    font-size: 18px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background: #007bff;
+    color: #fff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #007bff;
+    border: 2px solid #007bff;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    color: #444;
+    transform: scale(1.04);
+}
+
+.heading{
+    padding:20px 0px;
+    text-align: center;
+    justify-content: center;
+    font-size:30px
+}
+#about{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0px 20px;
+    align-items: center;
+    gap:50px;
+}
+.About-right>p{
+    font-size: 20px;
+    text-decoration:2px solid black;
+    font-family: 'Poppins', sans-serif;
+}
+.About-left>img {
+    width: 300px;         
+    height: 300px;        
+    object-fit: cover;    
+    border-radius: 50%;
+}
+p+ul{
+    list-style: none;
+    padding: 20px 0px;
+}
+
+#Skills{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 4 images per row */
+    gap: 20px;
+    justify-items: center;
+    padding: 20px;
+}
+
+#Skills img{
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+#Projects{
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.project{
+    background:#fff;
+    width:300px;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.project img{
+    width:180px;
+    height:auto;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.project .box{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+}
+
+.project h2{
+    font-size:20px;
+}
+
+.project p{
+    font-size:14px;
+    line-height:1.5;
+    color:#555;
+}
+
+.project button{
+    margin-top:15px;
+    background:#007bff;
+    border:none;
+    padding:8px 16px;
+    border-radius:6px;
+}
+
+.project button a{
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.project button:hover{
+    color:rgb(25, 24, 24);
+    font-size:16px;
+}
+
+.project button a:hover{
+    color:black;
+}
+span{
+    color:rgb(14, 14, 220);
+}
+
+#contact{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: antiquewhite;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    gap:15px;
+}
+
+input{
+    width:40vw;
+    height:50px;
+    border-radius:20px;
+    font-size: 20px;
+
+
+}
+textarea{
+    width:40vw;
+    height:30px;
+    border-radius:20px;
+    font-size: 20px;
+    resize: none;
+
+}
+textarea::placeholder,input::placeholder{
+    padding:20px;
+}
+#form>button:hover{
+    color: #555;
+    padding:10px 300px;
+    border-radius: 20px;
+}
+.bttn{
+    background:#328eef;
+    height:28px;
+    width:100px;
+    color: white;
+    border-radius: 10px;
+}
+.bttn:hover{
+    color: rgb(7, 7, 7);
+    transform: scaleX();
+}
+
+.fixed-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background:white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+.fixed-footer a img {
+    width: 40px;
+    height: 28px;
+    transition: 0.3s;
+}
+
+.fixed-footer a:hover img {
+    transform: scale(1.2);
+}
+
+#foo{
+    color: #040404;
+}
+
+
+
+
+
+
+
+@media (max-width:870px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+    header nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    #banner {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        text-align: center;
+    }
+    #banner h2 {
+        font-size: 30px;
+    }
+    #banner p {
+        font-size: 16px;
+    }
+    .left>h2{
+        font-size: 52px;
+    }
+    
+    #about{
+        display: flex;
+        justify-content: center;
+    
+        align-items: center;
+        padding:0 20px;
+        gap:50px;
+    }
+.About-right>p{
+    font-size: 20px;
+    text-decoration:2px solid black;
+    font-family: 'Poppins', sans-serif;
+    font-size: ;
+}
+}
